@@ -1,0 +1,39 @@
+# Vest Self
+
+> Vest Self is an accountability app that helps people follow through on the goals they keep putting off. You tell it what you want to achieve; it turns that into a specific goal, a plan and small steps, then keeps you showing up with an accountability partner, a community, streaks, check-ins and optional stakes. Tagline: "Invest in your best self."
+
+Vest Self is an accountability app, not an AI goal planner or a productivity tool. The idea is simple: you bring the dream and take the action; Vest Self builds the path and the accountability around it.
+
+How it works:
+
+1. Tell us what you want to achieve (for example, "I want to run a half marathon"). Vest Self turns it into a clear goal with a plan and steps you can actually take.
+2. Put accountability behind your promise. Invite an accountability partner, find community, and choose your level of commitment.
+3. Show up, check in, keep going. Complete steps, build streaks and make your progress visible.
+
+Ways to stay accountable:
+
+- Accountability partner: someone in your corner who knows what you're working towards.
+- Community: people chasing their own goals and celebrating each other's wins.
+- Streaks and check-ins: a reason to keep coming back.
+- Optional stakes: put something on the line for an extra push. Stakes are always optional.
+
+Vest Self was selected for Web Summit ALPHA 2026 in Lisbon. Early users join as founding members.
+
+## Get started
+
+- [Set your goal](https://web.vestself.app/onboarding/0?step=0): start in the app
+- [Join the waitlist](https://www.vestself.app/waitlist): early access and founding membership
+
+## Company
+
+- [Website](https://www.vestself.app/)
+- [Contact](mailto:hello@vestself.app): hello@vestself.app
+- [Instagram](https://www.instagram.com/vestself)
+- [TikTok](https://www.tiktok.com/@vestself)
+- [Threads](https://www.threads.com/@vestself)
+- [LinkedIn](https://www.linkedin.com/company/vestself/)
+
+## Optional
+
+- [Terms](https://www.vestself.app/terms)
+- [Privacy policy](https://www.vestself.app/privacy)
