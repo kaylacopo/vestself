@@ -151,6 +151,8 @@ button { font: inherit; }
 .hero-form .wl-label, .hero-form .wl-note { text-align: center; }
 .hero-form .wl-label { color: var(--gold); } /* Text/Brand */
 .hero-microcopy { color: var(--fg-3); text-align: center; }
+.hero-member { color: var(--fg-4); text-align: center; margin-top: 6px; }
+.hero-member a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 900px) { .hero-title .g { display: block; } }
 
 /* Hero device: the real Home screen rising out of the fold. */
